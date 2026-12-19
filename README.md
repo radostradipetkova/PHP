@@ -7,6 +7,9 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 | Project | Topics |
 | --- | --- |
 | [01 — Vehicle Parking](projects/01-vehicle-parking/) | Abstract classes, inheritance, constructors, polymorphism, arrays of objects |
+| [02 — Books](projects/02-books/) | Classes, properties, constructors, methods |
+| [03 — Person and Programmer](projects/03-person-programmer/) | Inheritance, arrays, inherited constructors |
+| [04 — Article and Person Forms](projects/04-article-person-forms/) | Classes, HTML forms, POST requests |
 
 ## Repository structure
 
@@ -15,11 +18,12 @@ PHP/
   README.md
   projects/
     01-vehicle-parking/
-      README.md
-      index.php
+    02-books/
+    03-person-programmer/
+    04-article-person-forms/
 ```
 
-Each new exercise will have its own numbered project folder with its source code and instructions.
+Each new exercise has its own numbered project folder with its source code and instructions.
 
 ## Getting started
 
