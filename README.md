@@ -10,6 +10,7 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 | [02 — Books](projects/02-books/) | Classes, properties, constructors, methods |
 | [03 — Person and Programmer](projects/03-person-programmer/) | Inheritance, arrays, inherited constructors |
 | [04 — Article and Person Forms](projects/04-article-person-forms/) | Classes, HTML forms, POST requests |
+| [05 — Books Database](projects/05-books-database/) | MySQLi, HTML forms, CRUD, SQL queries |
 
 ## Repository structure
 
@@ -21,6 +22,7 @@ PHP/
     02-books/
     03-person-programmer/
     04-article-person-forms/
+    05-books-database/
 ```
 
 Each new exercise has its own numbered project folder with its source code and instructions.
