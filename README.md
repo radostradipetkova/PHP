@@ -11,6 +11,7 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 | [03 — Person and Programmer](projects/03-person-programmer/) | Inheritance, arrays, inherited constructors |
 | [04 — Article and Person Forms](projects/04-article-person-forms/) | Classes, HTML forms, POST requests |
 | [05 — Books Database](projects/05-books-database/) | MySQLi, HTML forms, CRUD, SQL queries |
+| [06 — Transport Inheritance](projects/06-transport-inheritance/) | Exam-style inheritance, constructors, getters, setters |
 
 ## Repository structure
 
@@ -23,6 +24,7 @@ PHP/
     03-person-programmer/
     04-article-person-forms/
     05-books-database/
+    06-transport-inheritance/
 ```
 
 Each new exercise has its own numbered project folder with its source code and instructions.
