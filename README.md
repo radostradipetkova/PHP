@@ -12,6 +12,11 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 | [04 — Article and Person Forms](projects/04-article-person-forms/) | Classes, HTML forms, POST requests |
 | [05 — Books Database](projects/05-books-database/) | MySQLi, HTML forms, CRUD, SQL queries |
 | [06 — Transport Inheritance](projects/06-transport-inheritance/) | Exam-style inheritance, constructors, getters, setters |
+| [07 — Students Database](projects/07-students-database/) | MySQLi, one-table CRUD, HTML forms |
+| [08 — Auto Shop Database](projects/08-auto-shop-database/) | MySQLi, one-table CRUD, HTML forms |
+| [09 — Pharmacy Database](projects/09-pharmacy-database/) | MySQLi, one-table CRUD, HTML forms |
+| [10 — Hotel Database](projects/10-hotel-database/) | MySQLi, one-table CRUD, HTML forms |
+| [11 — Employees Database](projects/11-employees-database/) | MySQLi, one-table CRUD, HTML forms |
 
 ## Repository structure
 
@@ -25,6 +30,11 @@ PHP/
     04-article-person-forms/
     05-books-database/
     06-transport-inheritance/
+    07-students-database/
+    08-auto-shop-database/
+    09-pharmacy-database/
+    10-hotel-database/
+    11-employees-database/
 ```
 
 Each new exercise has its own numbered project folder with its source code and instructions.
