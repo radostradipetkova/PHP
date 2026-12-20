@@ -17,6 +17,11 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 | [09 — Pharmacy Database](projects/09-pharmacy-database/) | MySQLi, one-table CRUD, HTML forms |
 | [10 — Hotel Database](projects/10-hotel-database/) | MySQLi, one-table CRUD, HTML forms |
 | [11 — Employees Database](projects/11-employees-database/) | MySQLi, one-table CRUD, HTML forms |
+| [12 — Product Class](projects/12-product-class/) | Properties, constructor, methods, return and echo |
+| [13 — Device Inheritance](projects/13-device-inheritance/) | extends, inherited constructors, parent, setters and getters |
+| [14 — Abstract Employees](projects/14-abstract-employees/) | Abstract method, two subclasses, parent constructor, polymorphism |
+| [15 — Abstract Shapes](projects/15-abstract-shapes/) | Abstract class, two abstract methods, getters, overriding |
+| [16 — Delivery Orders](projects/16-delivery-orders/) | Abstract class, two subclasses, array of objects, count and array_pop |
 
 ## Repository structure
 
@@ -35,6 +40,11 @@ PHP/
     09-pharmacy-database/
     10-hotel-database/
     11-employees-database/
+    12-product-class/
+    13-device-inheritance/
+    14-abstract-employees/
+    15-abstract-shapes/
+    16-delivery-orders/
 ```
 
 Each new exercise has its own numbered project folder with its source code and instructions.
