@@ -22,6 +22,10 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 | [14 — Abstract Employees](projects/14-abstract-employees/) | Abstract method, two subclasses, parent constructor, polymorphism |
 | [15 — Abstract Shapes](projects/15-abstract-shapes/) | Abstract class, two abstract methods, getters, overriding |
 | [16 — Delivery Orders](projects/16-delivery-orders/) | Abstract class, two subclasses, array of objects, count and array_pop |
+| [17 — Exam A — Appliance Hierarchy](projects/17-exam-appliances/) | Inheritance, constructor, setters and getters |
+| [18 — Exam A — Films Database](projects/18-exam-films-database/) | HTML form, one table, INSERT, SELECT, UPDATE, DELETE |
+| [19 — Exam B — Abstract Subscription](projects/19-exam-subscriptions/) | Abstract class, inherited constructors, methods, polymorphism |
+| [20 — Exam B — Courses Database](projects/20-exam-courses-database/) | HTML form, parameterized search, UPDATE, DELETE |
 
 ## Repository structure
 
@@ -45,6 +49,10 @@ PHP/
     14-abstract-employees/
     15-abstract-shapes/
     16-delivery-orders/
+    17-exam-appliances/
+    18-exam-films-database/
+    19-exam-subscriptions/
+    20-exam-courses-database/
 ```
 
 Each new exercise has its own numbered project folder with its source code and instructions.
