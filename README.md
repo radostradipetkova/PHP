@@ -26,6 +26,34 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 | [18 — Exam A — Films Database](projects/18-exam-films-database/) | HTML form, one table, INSERT, SELECT, UPDATE, DELETE |
 | [19 — Exam B — Abstract Subscription](projects/19-exam-subscriptions/) | Abstract class, inherited constructors, methods, polymorphism |
 | [20 — Exam B — Courses Database](projects/20-exam-courses-database/) | HTML form, parameterized search, UPDATE, DELETE |
+| [21 — Employer and Clients](projects/21-employer-clients-interfaces/) | Two interfaces, private fields, getters and setters |
+| [22 — Employee Payroll](projects/22-employee-payroll/) | Abstract class, polymorphism, salary calculations, sorting and totals |
+
+## Задачи от Word файла за подготовка
+
+Първата колона следва номерацията в документа. Отвори условието в папката на задачата или премини направо към решението.
+
+| № в Word | Задача | Решение |
+| --- | --- | --- |
+| 1 | [Студенти](projects/07-students-database/) | [create.php](projects/07-students-database/create.php) · [config.php](projects/07-students-database/config.php) · [index.php](projects/07-students-database/index.php) · [table.php](projects/07-students-database/table.php) |
+| 2 | [Магазин за автомобили](projects/08-auto-shop-database/) | [create.php](projects/08-auto-shop-database/create.php) · [config.php](projects/08-auto-shop-database/config.php) · [index.php](projects/08-auto-shop-database/index.php) · [table.php](projects/08-auto-shop-database/table.php) |
+| 3 | [Аптека](projects/09-pharmacy-database/) | [create.php](projects/09-pharmacy-database/create.php) · [config.php](projects/09-pharmacy-database/config.php) · [index.php](projects/09-pharmacy-database/index.php) · [table.php](projects/09-pharmacy-database/table.php) |
+| 4 | [Хотел](projects/10-hotel-database/) | [create.php](projects/10-hotel-database/create.php) · [config.php](projects/10-hotel-database/config.php) · [index.php](projects/10-hotel-database/index.php) · [table.php](projects/10-hotel-database/table.php) |
+| 5 | [Служители на фирма](projects/11-employees-database/) | [create.php](projects/11-employees-database/create.php) · [config.php](projects/11-employees-database/config.php) · [index.php](projects/11-employees-database/index.php) · [table.php](projects/11-employees-database/table.php) |
+| 6 | [Продукт в магазин](projects/12-product-class/) | [index.php](projects/12-product-class/index.php) |
+| 7 | [Електронни устройства](projects/13-device-inheritance/) | [index.php](projects/13-device-inheritance/index.php) |
+| 8 | [Заплати на служители](projects/14-abstract-employees/) | [index.php](projects/14-abstract-employees/index.php) |
+| 9 | [Геометрични фигури](projects/15-abstract-shapes/) | [index.php](projects/15-abstract-shapes/index.php) |
+| 10 | [Куриерски пратки](projects/16-delivery-orders/) | [index.php](projects/16-delivery-orders/index.php) |
+| 11 | [Електроуреди](projects/17-exam-appliances/) | [index.php](projects/17-exam-appliances/index.php) |
+| 12 | [Информация за филми](projects/18-exam-films-database/) | [create.php](projects/18-exam-films-database/create.php) · [config.php](projects/18-exam-films-database/config.php) · [index.php](projects/18-exam-films-database/index.php) · [table.php](projects/18-exam-films-database/table.php) |
+| 13 | [Абонаменти](projects/19-exam-subscriptions/) | [index.php](projects/19-exam-subscriptions/index.php) |
+| 14 | [Информация за курсове](projects/20-exam-courses-database/) | [create.php](projects/20-exam-courses-database/create.php) · [config.php](projects/20-exam-courses-database/config.php) · [index.php](projects/20-exam-courses-database/index.php) · [table.php](projects/20-exam-courses-database/table.php) |
+
+## Задачи от снимките
+
+- [Тест 2, вариант 5, задача 1 — Employer и Clients](projects/21-employer-clients-interfaces/): интерфейси `IName` и `IID`.
+- [Вариант 1, задача 1 — Управление на служители](projects/22-employee-payroll/): абстрактен клас `Employee`, наследници `Developer` и `Manager`.
 
 ## Repository structure
 
@@ -53,6 +81,8 @@ PHP/
     18-exam-films-database/
     19-exam-subscriptions/
     20-exam-courses-database/
+    21-employer-clients-interfaces/
+    22-employee-payroll/
 ```
 
 Each new exercise has its own numbered project folder with its source code and instructions.
