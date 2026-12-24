@@ -28,6 +28,8 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 | [20 — Exam B — Courses Database](projects/20-exam-courses-database/) | HTML form, parameterized search, UPDATE, DELETE |
 | [21 — Employer and Clients](projects/21-employer-clients-interfaces/) | Two interfaces, private fields, getters and setters |
 | [22 — Employee Payroll](projects/22-employee-payroll/) | Abstract class, polymorphism, salary calculations, sorting and totals |
+| [23 — Exam 12 — User and Admin](projects/23-exam-12-user-admin/) | Inherited constructor, setters, permissions array |
+| [24 — Exam 12 — Bank Accounts](projects/24-exam-12-bank-account/) | MySQLi, HTML forms, INSERT, SELECT, UPDATE by account number |
 
 ## Задачи от Word файла за подготовка
 
@@ -54,6 +56,8 @@ A growing collection of standalone PHP projects and exam-style programming exerc
 
 - [Тест 2, вариант 5, задача 1 — Employer и Clients](projects/21-employer-clients-interfaces/): интерфейси `IName` и `IID`.
 - [Вариант 1, задача 1 — Управление на служители](projects/22-employee-payroll/): абстрактен клас `Employee`, наследници `Developer` и `Manager`.
+- [Вариант 12, задача 1 — Потребител и администратор](projects/23-exam-12-user-admin/): `User`, `Admin`, конструктор и права.
+- [Вариант 12, задача 2 — Банкови сметки](projects/24-exam-12-bank-account/): създаване на база и таблица, запис, извеждане и промяна на избрана сметка.
 
 ## Repository structure
 
@@ -83,6 +87,8 @@ PHP/
     20-exam-courses-database/
     21-employer-clients-interfaces/
     22-employee-payroll/
+    23-exam-12-user-admin/
+    24-exam-12-bank-account/
 ```
 
 Each new exercise has its own numbered project folder with its source code and instructions.
